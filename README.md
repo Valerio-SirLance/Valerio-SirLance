@@ -186,21 +186,19 @@ I'm efficient in leading teams, organizing workflows, and ensuring ideas turn in
 
 ## 🍀 Interests & Hobbies
 
-<table align="center">
-  <tr>
-    <td valign="middle">
-      - 🎮 Playing games, especially narrative-driven and casual ones  <br/>
-      - 🎨 Exploring creativity through digital art, painting, and editing  <br/>
-      - 📋 Passionate about organizing, planning, and making things run perfectly  <br/>
-      - 🎧 Enjoying music, musicals, and playing instruments  <br/>
-      - 🗺️ Experiencing travel, galas, events, and new adventures  <br/>
-      - 🌐 Continuous learning through technology and real-world problem solving  
-    </td>
-    <td valign="top" width="160">
-      <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmtjeWlrdGo0Z2s0eW00ZHJsMnQ0ZXNsdm1waWdvYWF6YTZmeXcwdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/7rwetR1oo7XsV9vUsf/giphy.gif" alt="Rowlet" width="150">
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+🎮 **Playing games**, especially narrative-driven and casual ones  
+🎨 **Exploring creativity** through digital art, painting, and editing  
+📋 **Passionate about organizing**, planning, and making things run perfectly  
+🎧 **Enjoying music**, musicals, and playing instruments  
+🗺️ **Experiencing travel**, galas, events, and new adventures  
+🌐 **Continuous learning** through technology and real-world problem solving  
+<br/>
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNmtjeWlrdGo0Z2s0eW00ZHJsMnQ0ZXNsdm1waWdvYWF6YTZmeXcwdiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/7rwetR1oo7XsV9vUsf/giphy.gif" alt="Rowlet" width="250"/>
+
+</div>
+
 
 ---
 
