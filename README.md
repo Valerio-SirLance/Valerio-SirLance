@@ -124,8 +124,13 @@ I'm efficient in leading teams, organizing workflows, and ensuring ideas turn in
 
 ## 📌 Featured Projects
 
-### [📈 PUP eQAR 3.0](https://research.pup.edu.ph/qar/)
-**Laravel • MySQL**
+<div align="center">
+  <a href="https://research.pup.edu.ph/qar/" target="_blank">
+    <img src="gifs/pup eqar 3.0.gif" alt="pup eqar 3.0" width="600">
+  </a>  
+</div>
+
+### [📈 PUP eQAR 3.0](https://research.pup.edu.ph/qar/) | **Laravel • MySQL**
 
 - Academic quality assurance system
 - Implemented **auto-validation**, **speech-to-text**, analytics, and accessibility features
@@ -133,8 +138,13 @@ I'm efficient in leading teams, organizing workflows, and ensuring ideas turn in
 
 ---
 
-### [🎨 Kajas](https://github.com/Valerio-SirLance/Kajas_by_Midknight)
-**Angular • TypeScript**
+<div align="center">
+  <a href="https://github.com/Valerio-SirLance/Kajas_by_Midknight" target="_blank">
+    <img src="gifs/kajas.gif" alt="kajas" width="600">
+  </a>
+</div>
+
+### [🎨 Kajas](https://github.com/Valerio-SirLance/Kajas_by_Midknight) | **Angular • TypeScript • Notion**
 
 - Full-stack web application with secure authentication
 - Features email login, OTP verification, image processing, and profile workflows
@@ -142,8 +152,13 @@ I'm efficient in leading teams, organizing workflows, and ensuring ideas turn in
 
 ---
 
-### [✏️ Likha](https://github.com/Valerio-SirLance/Likha_by_Midknight)
-**HTML • CSS • JavaScript • PHP**
+<div align="center">
+  <a href="https://github.com/Valerio-SirLance/Likha_by_Midknight" target="_blank">
+    <img src="gifs/likha.gif" alt="likha" width="600">
+  </a>
+</div>
+
+### [✏️ Likha](https://github.com/Valerio-SirLance/Likha_by_Midknight) | **HTML • CSS • JavaScript • PHP • Notion**
 
 - Platform designed for artists and creatives
 - Integrated external APIs and interactive UI features
@@ -151,8 +166,13 @@ I'm efficient in leading teams, organizing workflows, and ensuring ideas turn in
 
 ---
 
-### [🌙 Dreaming](https://midknights.itch.io/dreaming)
-**GDevelop 5**
+<div align="center">
+  <a href="https://midknights.itch.io/dreaming" target="_blank">
+    <img src="gifs/dreaming.gif" alt="dreaming" width="600">
+  </a>
+</div>
+
+### [🌙 Dreaming](https://midknights.itch.io/dreaming) | **GDevelop 5 • Aseprite • BandLab**
 
 - Narrative-driven interactive project focused on atmosphere and emotion
 - Designed gameplay flow, mechanics, and visual direction
@@ -160,8 +180,13 @@ I'm efficient in leading teams, organizing workflows, and ensuring ideas turn in
 
 ---
 
-### [🎮 Wolfie Match](https://purple-wolfe.itch.io/wolfie-match)
-**GDevelop 5**
+<div align="center">
+  <a href="https://purple-wolfe.itch.io/wolfie-match" target="_blank">
+    <img src="gifs/wolfie match.gif" alt="wolfie match" width="600">
+  </a>
+</div>
+  
+### [🎮 Wolfie Match](https://purple-wolfe.itch.io/wolfie-match) | **GDevelop 5 • Aseprite**
 
 - Educational game for children
 - Designed gameplay, assets, and performance flow
